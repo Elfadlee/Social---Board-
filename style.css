@@ -1,0 +1,28 @@
+
+
+*{box-sizing:border-box}
+/* html,body{height:100%} */
+body{
+  margin:0;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  color:var(--text);
+  background:var(--bg);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+
+#btnShowCommentsID{
+ 
+  background-color: white;
+  border: none;
+  color:#346efd;
+ 
+  cursor: pointer;
+
+  border-radius: 50px;
+ 
+
+}
+
+

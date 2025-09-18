@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons|Material+Icons+Outlined" rel="stylesheet" />
+  <title>SocialBoard</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="./node_modules/axios/dist/axios.min.js"></script>
+</head>
+<body>
+
+          
+
+            <div id="msgBox" 
+                    class="alert alert-success alert-dismissible fade d-none shadow-lg" 
+                    role="alert" 
+                    style="width: 500px; height: 150px; 
+                            position: fixed; 
+                            top: 12%; left: 50%; 
+                            transform: translate(-50%, -50%); z-index: 9999">
+
+                      <h6 style="width: 100%; height: 20%; ;">Message</h6>
+                      <hr style="width: 100%; padding: 0; margin: 0;">
+                      <br>
+                      <p>
+
+                        Worng information
+
+                      </p>
+                  <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+            </div>
+
+            <!--main Container-->
+        <div class="container-sm text-black w-100 d-flex align-content-center justify-content-center flex-column" >
+               
+            <div class="container w-50 mt-5 border border-3 p-4">          
+                        <div class="modal-body ">
+                                    <form>
+                                          <div class="mb-3">
+                                            <label for="recipient-name" class="col-form-label">User Name :</label>
+                                            <input id="user-name-id"type="text" class="form-control" value="elfadlee">
+                                          </div>
+                                          <div class="mb-3">
+                                            <label for="recipient-name" class="col-form-label">Password :</label>
+                                            <input id="password-id"type="password" class="form-control" value="123456" >
+                                          </div>
+                                    </form>
+                                  </div>
+                                  <div class="modal-footer">
+                                          <button onclick="window.location.href='HomePage.html'" type="button" class="btn btn-secondary mx-2" data-bs-dismiss="modal">Close</button>
+                                          <button onclick="loginClick()"  id="btn-id"type="button" class="btn btn-primary">Login</button>
+                                  </div>
+                            </div>
+
+              </div>
+
+   
+        </div>
+        <!--//main Container//-->
+
+     
+  <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
