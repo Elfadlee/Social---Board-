@@ -21,4 +21,6 @@ Technologies
 Usage
 1. Clone this repo.  
 2. Open `HomePage.html` in your browser.  
-3. Register or log in to start creating and viewing posts.  
+3. Register or log in to start creating and viewing posts.
+
+   Author Developed by*Najeh Elfadlee
